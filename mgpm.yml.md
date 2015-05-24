@@ -4,17 +4,19 @@ github:
 
 repositories:
   -
+    # generic git repository
     type: git
     name: acme
     url: http://example.com/acme.git
 
   -
-    # Host type
+    # github provider
     type: github
     owner: acme
     name: 'foo|bar' # regexp pattern
 
   -
+    # gitlab provider
     type: gitlab
     url: http://example.com/
     token: abcdef0123456789...
