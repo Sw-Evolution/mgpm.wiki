@@ -1,3 +1,4 @@
+```yaml
 github:
   token: abcdef0123456789...
 
@@ -19,3 +20,4 @@ repositories:
     token: abcdef0123456789...
     namespace: acme
     project: 'foo|bar' # regexp pattern
+```
