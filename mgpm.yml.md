@@ -11,6 +11,13 @@ repositories:
     url: http://example.com/acme.git
 
   -
+    # cgit provider
+    type: cgit
+    baseUrl: http://cgit.my.host # base url (index) to your cgit
+    pathPrefix: /projects/acme/ # path prefix of scrapped repositories
+    path: example # (optional) sub-path inside working directory
+
+  -
     # github provider
     type: github
     owner: acme # name of the owner
